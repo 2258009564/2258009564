@@ -72,7 +72,7 @@ Windows / WSL · 算法练习 · 系统学习 · 工具开发
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C134%20hrs%2045%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-372%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-373%20hrs%2033%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -113,51 +113,51 @@ Sunday                   87 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 41 mins       ██████████████████░░░░░░░   72.98 % 
-C++                      35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
-Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
-PowerShell               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
-TeX                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+Other                    3 hrs 26 mins       ███████████████░░░░░░░░░░   61.16 % 
+C++                      35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
+PowerShell               31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+Python                   31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
+Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
 
 🔥 Editors: 
-Codex Vscode             3 hrs 52 mins       ███████████████████░░░░░░   76.69 % 
-VS Code                  39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-Codex CLI                22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
-Antigravity Desktop      8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
+Codex Vscode             4 hrs 11 mins       ███████████████████░░░░░░   74.34 % 
+Codex CLI                47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+VS Code                  34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+Antigravity Desktop      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🐱‍💻 Projects: 
-deskbox-ai-widgetid-5a10b54 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-android-flclash-windows-f45 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-MYWORK                   36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
-new-chat                 34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
-ic-latex-pdf             34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+deskbox-ai-widgetid-5a10b54 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+project-to-template-repor49 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+android-flclash-windows-f45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
+ic-latex-pdf             35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
+MYWORK                   34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
 
 💻 Operating System: 
-Windows                  5 hrs 3 mins        █████████████████████████   100.00 % 
+Windows                  5 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 38 mins (91.65%)
+⏱ AI Coding Time: 5 hrs 12 mins (92.5%)
 
-✍️ 2,145 lines written by AI, 357 lines written by hand (85.73% AI-written)
+✍️ 2,185 lines written by AI, 357 lines written by hand (85.96% AI-written)
 
-🔤 2,633,335 Input Tokens, 210,690 Output Tokens
+🔤 3,281,124 Input Tokens, 269,918 Output Tokens
 
-💵 $31.12 Estimated AI Cost This Week
+💵 $114.65 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 98 AI Prompts
+🧠 25 AI Sessions, 91 AI Prompts
 
-GPT                      2,154 lines         █████████████████████████   100.00 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      2,154 lines         █████████████████████████   98.18 % 
+Codex-Vscode             40 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 85.73% of written lines came from AI
-📚 Verbose Prompter — average 5,363 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 16.67% of changed lines were hand-edited
+🤖 AI-Driven — 85.96% of written lines came from AI
+📚 Verbose Prompter — average 5,226 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 16.42% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -177,7 +177,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/2258009564/2258009564/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:08:28 UTC
+ Last Updated on 06/12/2026 00:21:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
