@@ -70,9 +70,9 @@ Windows / WSL · 算法练习 · 系统学习 · 工具开发
 <summary><b>展开 WakaTime 编码统计</b></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C134%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C135%20hrs%2034%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-373%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-374%20hrs%2023%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -113,51 +113,49 @@ Sunday                   87 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 26 mins       ███████████████░░░░░░░░░░   61.16 % 
-C++                      35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
-PowerShell               31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-Python                   31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Other                    2 hrs 6 mins        ██████████████░░░░░░░░░░░   56.69 % 
+PowerShell               31 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
+Python                   31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+TeX                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
 
 🔥 Editors: 
-Codex Vscode             4 hrs 11 mins       ███████████████████░░░░░░   74.34 % 
-Codex CLI                47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
-VS Code                  34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
-Antigravity Desktop      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+Codex Vscode             2 hrs 55 mins       ████████████████████░░░░░   78.87 % 
+Codex CLI                46 mins             █████░░░░░░░░░░░░░░░░░░░░   20.90 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 
 🐱‍💻 Projects: 
-deskbox-ai-widgetid-5a10b54 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
-project-to-template-repor49 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
-android-flclash-windows-f45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-ic-latex-pdf             35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
-MYWORK                   34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+project-to-template-repor49 mins             ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
+android-flclash-windows-f45 mins             █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
+ic-latex-pdf             35 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
+new-chat                 34 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+project-to-template-repor27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
 
 💻 Operating System: 
-Windows                  5 hrs 38 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 42 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 12 mins (92.5%)
+⏱ AI Coding Time: 3 hrs 42 mins (100.0%)
 
-✍️ 2,185 lines written by AI, 357 lines written by hand (85.96% AI-written)
+✍️ 2,185 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,281,124 Input Tokens, 269,918 Output Tokens
+🔤 2,481,113 Input Tokens, 223,354 Output Tokens
 
-💵 $114.65 Estimated AI Cost This Week
+💵 $108.09 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 91 AI Prompts
+🧠 17 AI Sessions, 42 AI Prompts
 
 GPT                      2,154 lines         █████████████████████████   98.18 % 
 Codex-Vscode             40 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 85.96% of written lines came from AI
-📚 Verbose Prompter — average 5,226 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 16.42% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 8,406 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -177,7 +175,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/2258009564/2258009564/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:21:13 UTC
+ Last Updated on 07/12/2026 00:27:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
