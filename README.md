@@ -89,21 +89,21 @@ Windows / WSL · 算法练习 · 系统学习 · 工具开发
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                47 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
-🌆 Daytime                225 commits         ██████░░░░░░░░░░░░░░░░░░░   24.86 % 
-🌃 Evening                525 commits         ███████████████░░░░░░░░░░   58.01 % 
-🌙 Night                  108 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+🌞 Morning                47 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+🌆 Daytime                225 commits         ██████░░░░░░░░░░░░░░░░░░░   24.75 % 
+🌃 Evening                529 commits         ███████████████░░░░░░░░░░   58.20 % 
+🌙 Night                  108 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   241 commits         ███████░░░░░░░░░░░░░░░░░░   26.63 % 
-Tuesday                  81 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Wednesday                95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
-Thursday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
-Friday                   262 commits         ███████░░░░░░░░░░░░░░░░░░   28.95 % 
-Saturday                 99 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
-Sunday                   87 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+Monday                   245 commits         ███████░░░░░░░░░░░░░░░░░░   26.95 % 
+Tuesday                  81 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+Wednesday                95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
+Thursday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
+Friday                   262 commits         ███████░░░░░░░░░░░░░░░░░░   28.82 % 
+Saturday                 99 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
+Sunday                   87 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
 ```
 
 
@@ -113,47 +113,49 @@ Sunday                   87 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 6 mins        ██████████████░░░░░░░░░░░   56.69 % 
-PowerShell               31 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
-Python                   31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
-Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-TeX                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+Other                    2 hrs 24 mins       ██████████████░░░░░░░░░░░   56.79 % 
+PowerShell               31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Python                   31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+JavaScript               19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
 
 🔥 Editors: 
-Codex Vscode             2 hrs 55 mins       ████████████████████░░░░░   78.87 % 
-Codex CLI                46 mins             █████░░░░░░░░░░░░░░░░░░░░   20.90 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+Codex Vscode             3 hrs 39 mins       ██████████████████████░░░   86.02 % 
+Codex CLI                34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🐱‍💻 Projects: 
-project-to-template-repor49 mins             ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
-android-flclash-windows-f45 mins             █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
-ic-latex-pdf             35 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-new-chat                 34 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-project-to-template-repor27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+project-to-template-repor49 mins             █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+android-flclash-windows-f45 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.77 % 
+https-github-com-fanzy27-44 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
+ic-latex-pdf             35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+project-to-template-repor27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
 
 💻 Operating System: 
-Windows                  3 hrs 42 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 42 mins (100.0%)
+⏱ AI Coding Time: 4 hrs 15 mins (100.0%)
 
-✍️ 2,185 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,289 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,481,113 Input Tokens, 223,354 Output Tokens
+🔤 1,969,870 Input Tokens, 234,502 Output Tokens
 
-💵 $108.09 Estimated AI Cost This Week
+💵 $96.08 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 42 AI Prompts
+🧠 19 AI Sessions, 43 AI Prompts
 
-GPT                      2,154 lines         █████████████████████████   98.18 % 
-Codex-Vscode             40 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+GPT                      2,258 lines         █████████████████████████   98.26 % 
+Codex-Vscode             40 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 8,406 characters per prompt
+📚 Verbose Prompter — average 8,207 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -175,7 +177,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/2258009564/2258009564/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:27:13 UTC
+ Last Updated on 08/12/2026 06:10:24 UTC
 <!--END_SECTION:waka-->
 
 </details>
