@@ -1,7 +1,7 @@
 <p><a href="https://codeforces.com/profile/alisa22580"><picture><source media="(max-width: 600px)" srcset="./art/cover-m.svg"><img align="top" width="100%" src="./art/cover.svg" alt="alisa22580 · ACMer · Codeforces 当前分、峰值与逐场走势。2026 ICPC 上海、CCPC 长春铜牌，ICPC 重庆金牌第 12 名"></picture></a><a href="https://github.com/Glassous/BetterHRBUST"><picture><source media="(max-width: 600px)" srcset="./art/product-m.webp"><img align="top" width="100%" src="./art/product.webp" alt="BetterHRBUST · 哈尔滨理工大学开源教务客户端，支持离线课表、考试日程与成绩分析。Android、Web、Desktop、TUI、Userscript"></picture></a><picture><source media="(max-width: 600px)" srcset="./art/heroines-m.webp"><img align="top" width="100%" src="./art/heroines.webp" alt="Favorite Heroines · 新海天（9-nine-）、和泉妃爱（ハミダシクリエイティブ）、在原七海（RIDDLE JOKER）、春日野穹（ヨスガノソラ）"></picture><a href="https://github.com/2258009564?tab=overview"><picture><source media="(max-width: 600px)" srcset="./art/log-m.svg"><img align="top" width="100%" src="./art/log.svg" alt="WakaTime 编码总时长、AI 编码时长及 GitHub 逐日贡献日历"></picture></a></p>
 
 <details>
-<summary>竞赛记录　/　ICPC · CCPC · 蓝桥杯</summary>
+<summary>竞赛记录与奖项</summary>
 
 - **区域赛**　2026 [ICPC 上海](https://rl.algoux.cn/ranklist/icpc2026shanghai)、CCPC 长春两站铜牌。
 - **省赛**　2026 ICPC 重庆金牌（第 12 名），2025 CCPC 黑龙江银牌。
@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>编码明细　/　WakaTime · 每日更新</summary>
+<summary>WakaTime 每日编码明细</summary>
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C137%20hrs%2023%20mins-blue?style=flat)
@@ -140,4 +140,4 @@ C++ · Go · Python · JavaScript · Lua · Git · Neovim · VS Code · Windows 
 
 </details>
 
-<p align="center"><a href="https://codeforces.com/profile/alisa22580">Codeforces</a> · <a href="https://github.com/Glassous/BetterHRBUST">BTH</a> · <a href="https://alisa22580.pages.dev/">数字花园</a> · <a href="https://github.com/2258009564?tab=repositories">仓库</a></p>
+<p align="center"><a href="https://codeforces.com/profile/alisa22580">Codeforces</a> · <a href="https://alisa22580.pages.dev/">数字花园</a> · <a href="https://github.com/2258009564?tab=repositories">仓库</a></p>
