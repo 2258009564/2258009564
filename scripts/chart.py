@@ -15,8 +15,8 @@ def render(mobile, suffix):
  viewBox="0 0 {width} {height}" font-family="Arial,Helvetica,sans-serif" fill="white">
 <title>alisa22580 · Codeforces peak {max(ratings)}, current {ratings[-1]}</title>
 <style>@media (prefers-reduced-motion:no-preference){{polyline{{animation:trace 1.25s ease-out}}@keyframes trace{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}}}</style>
-{Path(f'data/wind{suffix}.svgpart').read_text()}
-<image class="hair" width="{width}" height="{height}" xlink:href="data:image/webp;base64,{base}"/>"""]
+<image width="{width}" height="{height}" xlink:href="data:image/webp;base64,{base}"/>
+{Path(f'data/wind{suffix}.svgpart').read_text()}"""]
 
 
 
