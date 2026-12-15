@@ -1,9 +1,9 @@
-<p><a href="https://codeforces.com/profile/alisa22580"><picture><source media="(max-width: 600px)" srcset="./art/cover-m.svg"><img align="top" width="100%" src="./art/cover.svg" alt="alisa22580 · ACMer · Codeforces 当前分、峰值与逐场走势。2026 ICPC 上海、CCPC 长春铜牌，ICPC 重庆金牌第 12 名"></picture></a><a href="https://github.com/Glassous/BetterHRBUST"><picture><source media="(max-width: 600px)" srcset="./art/product-m.webp"><img align="top" width="100%" src="./art/product.webp" alt="BetterHRBUST · 哈尔滨理工大学开源教务客户端，支持离线课表、考试日程与成绩分析。Android、Web、Desktop、TUI、Userscript"></picture></a><picture><source media="(max-width: 600px)" srcset="./art/heroines-m.webp"><img align="top" width="100%" src="./art/heroines.webp" alt="Favorite Heroines · 新海天（9-nine-）、和泉妃爱（ハミダシクリエイティブ）、在原七海（RIDDLE JOKER）、春日野穹（ヨスガノソラ）"></picture><a href="https://github.com/2258009564?tab=overview"><picture><source media="(max-width: 600px)" srcset="./art/log-m.svg"><img align="top" width="100%" src="./art/log.svg" alt="WakaTime 编码总时长、AI 编码时长及 GitHub 逐日贡献日历"></picture></a></p>
+<p><a href="https://codeforces.com/profile/alisa22580"><picture><source media="(max-width: 600px)" srcset="./art/cover-m.svg"><img align="top" width="100%" src="./art/cover.svg" alt="alisa22580 · ACMer · Codeforces 当前分、峰值与逐场走势。2026 ICPC Asia Shanghai Regional — Bronze，CCPC 长春铜牌，ICPC 重庆金牌第 12 名"></picture></a><a href="https://github.com/Glassous/BetterHRBUST"><picture><source media="(max-width: 600px)" srcset="./art/product-m.webp"><img align="top" width="100%" src="./art/product.webp" alt="BetterHRBUST · 哈尔滨理工大学开源教务客户端，支持离线课表、考试日程与成绩分析。Android、Web、Desktop、TUI、Userscript"></picture></a><picture><source media="(max-width: 600px)" srcset="./art/heroines-m.webp"><img align="top" width="100%" src="./art/heroines.webp" alt="Favorite Heroines · 新海天（9-nine-）、和泉妃爱（ハミダシクリエイティブ）、在原七海（RIDDLE JOKER）、春日野穹（ヨスガノソラ）"></picture><picture><source media="(max-width: 600px)" srcset="./art/log-m.svg"><img align="top" width="100%" src="./art/log.svg" alt="WakaTime 编码总时长、AI 编码时长、每周编辑器使用分布与 GitHub 逐日贡献日历"></picture></p>
 
 <details>
 <summary>竞赛记录与奖项</summary>
 
-- **区域赛**　2026 [ICPC 上海](https://rl.algoux.cn/ranklist/icpc2026shanghai)、CCPC 长春两站铜牌。
+- **区域赛**　2026 ICPC Asia Shanghai Regional — Bronze。2026 CCPC 长春站铜牌。
 - **省赛**　2026 ICPC 重庆金牌（第 12 名），2025 CCPC 黑龙江银牌。
 - **邀请赛**　2026 ICPC 广西、沈阳两站银牌。
 - **东北赛**　2025 CCPC 铜牌。
@@ -131,13 +131,11 @@ PowerShell               1 repo              █░░░░░░░░░░�
 <details>
 <summary>其他项目与开发环境</summary>
 
-- [Raft Study](https://github.com/2258009564/raft-study) · 分布式系统学习笔记
-- [SelectEcho](https://github.com/2258009564/SelectEcho) · 浏览器划词翻译扩展
-- [cph_for_nvim](https://github.com/2258009564/cph_for_nvim) · 从 Competitive Companion 接收样例并在 Neovim 中运行
-- [MYWORK](https://github.com/2258009564/MYWORK) · 算法练习、模板与竞赛配置
+- Raft Study · 分布式系统学习笔记
+- SelectEcho · 浏览器划词翻译扩展
+- cph_for_nvim · 从 Competitive Companion 接收样例并在 Neovim 中运行
+- MYWORK · 算法练习、模板与竞赛配置
 
 C++ · Go · Python · JavaScript · Lua · Git · Neovim · VS Code · Windows / WSL
 
 </details>
-
-<p align="center"><a href="https://codeforces.com/profile/alisa22580">Codeforces</a> · <a href="https://alisa22580.pages.dev/">数字花园</a> · <a href="https://github.com/2258009564?tab=repositories">仓库</a></p>

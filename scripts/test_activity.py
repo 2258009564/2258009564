@@ -2,7 +2,7 @@ import unittest
 from datetime import date, timedelta
 from xml.etree import ElementTree
 
-from activity import draw, totals
+from activity import draw, totals, weekly
 
 
 class TestActivity(unittest.TestCase):
@@ -12,6 +12,11 @@ class TestActivity(unittest.TestCase):
                          ["1,137h 23m", "384h 31m"])
         with self.assertRaises(ValueError):
             totals("incomplete")
+
+    def test_editor_summary(self):
+        sample = "Editors:\nVS Code    2 hrs   75.50 %\nVim    1 hr   24.50 %\n\n3 AI Sessions, 7 AI Prompts"
+        self.assertEqual(weekly(sample), ([("VS Code", 75.5), ("Vim", 24.5)], ("3", "7")))
+        self.assertEqual(weekly(""), ([], None))
 
     def test_week_and_calendar(self):
         start = date(2025, 1, 5)

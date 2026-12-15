@@ -4,6 +4,7 @@ import json
 import os
 import re
 import subprocess
+from html import escape
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -38,14 +39,27 @@ def totals(readme):
     return [f"{h}h {m}m" for h, m in values]
 
 
-def draw(calendar, times, days, mobile):
+def weekly(readme):
+    section = readme.partition("Editors:")[2].strip().split("\n\n")[0]
+    editors = []
+    for line in section.splitlines():
+        match = re.match(r"(.+?)\s{2,}.*?([\d.]+)\s*%\s*$", line)
+        if match and 0 < float(match[2]) <= 100:
+            editors.append((match[1].strip(), float(match[2])))
+    usage = re.search(r"([\d,]+) AI Sessions?, ([\d,]+) AI Prompts?", readme)
+    return editors[:3], usage.groups() if usage else None
+
+
+def draw(calendar, times, days, mobile, stats=((), None)):
     weeks = calendar["weeks"]
     counts = [d for w in weeks for d in w["contributionDays"]]
     if len(counts) < 365 or sum(d["contributionCount"] for d in counts) != calendar["totalContributions"]:
         raise ValueError("Incomplete calendar")
     width, x, rail = (600, 54, 25) if mobile else (1000, 78, 37)
     y = 246
-    height = y + (175 if days else 0) + (221 if mobile else 248)
+    editors, usage = stats
+    extra = (72 + 42*len(editors) if editors else 0) + (59 if usage else 0)
+    height = y + extra + (223 if days else 0) + (221 if mobile else 248)
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
              'font-family="Arial,Helvetica,sans-serif" fill="#111933" font-weight="700">',
              '<rect width="100%" height="100%" fill="#e9e9f3"/>',
@@ -58,11 +72,31 @@ def draw(calendar, times, days, mobile):
 
     text(x, 33, "WAKATIME", 21, 'font-family="monospace"')
     text(x-3, 112, "Coding log", 71, 'letter-spacing="-4"')
+    parts.append('<path transform="translate(437 76)" fill="#ff6249" d="M0 -23 L5 -6 22 -15 10 0 23 7 6 6 4 23 -3 9 -20 20 -9 3 -23 -4 -6 -5Z"/>')
     for i, label in enumerate(["Code time", "AI code time"]):
         left = x + i*(260 if mobile else 432)
         text(left, 161, label, 23, 'fill="#2548df"')
         text(left, 211, times[i], 37 if mobile else 45)
+    if editors:
+        text(x, y+24, "Editors this week", 26)
+        for i, (editor, share) in enumerate(editors):
+            row = y+72+i*42
+            start = x + (195 if mobile else 250)
+            length = width-start-141
+            name = editor if len(editor) <= 14 else editor[:13]+"…"
+            text(x, row, escape(name), 22)
+            for fraction, color in [(1, "#d0d4e8"), (share/100, "#2548df")]:
+                parts.append(f'<rect x="{start}" y="{row-13}" width="{length*fraction:.2f}" height="10" fill="{color}"/>')
+            text(width-35, row, f"{share:.2f}%", 21, 'text-anchor="end"')
+        y += 72+42*len(editors)
+    if usage:
+        text(x, y+16, f"{usage[0]} AI sessions  ·  {usage[1]} prompts this week", 23, 'fill="#2548df"')
+        y += 59
     if days:
+        minutes = round(sum(v for _,v in days)/60)
+        text(x, y+24, "Last 7 days", 26)
+        text(width-35, y+24, f"{minutes//60}h {minutes%60:02}m", 26, 'text-anchor="end" fill="#2548df"')
+        y += 48
         step = (width-x-24)/7
         for i, (d, seconds) in enumerate(days):
             left = x+i*step
@@ -90,10 +124,11 @@ def draw(calendar, times, days, mobile):
 if __name__ == "__main__":
     payload = subprocess.check_output(["gh", "api", "graphql", "-f", "query="+QUERY])
     calendar = json.loads(payload)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    times = totals(Path("README.md").read_text(encoding="utf8"))
+    readme = Path("README.md").read_text(encoding="utf8")
+    times = totals(readme)
     key = os.environ.get("WAKATIME_API_KEY")
     days = summaries(key) if key else []
     if not days and os.environ.get("GITHUB_ACTIONS"):
         raise ValueError("Missing WakaTime secret")
     for suffix in ["", "-m"]:
-        Path(f"art/log{suffix}.svg").write_text(draw(calendar, times, days, bool(suffix)), encoding="utf8")
+        Path(f"art/log{suffix}.svg").write_text(draw(calendar, times, days, bool(suffix), weekly(readme)), encoding="utf8")
