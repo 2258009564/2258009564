@@ -15,7 +15,7 @@
 <text x="32" y="301" font-size="29" font-weight="700" letter-spacing="0" font-family="Arial,Helvetica,sans-serif" fill="#162144">Codeforces</text>
 <text x="32" y="335" font-size="21" font-weight="700" letter-spacing="2" font-family="Arial,Helvetica,sans-serif" fill="#162144">PEAK RATING</text>
 <text x="32" y="404" font-size="33" font-weight="700" letter-spacing="0" font-family="Arial,Helvetica,sans-serif" fill="#ffffff">1838 current</text>
-<text x="32" y="446" font-size="24" font-weight="700" letter-spacing="0" font-family="Arial,Helvetica,sans-serif" fill="#b5cbff">36 rated contests</text>
-<text x="453" y="405" font-size="24" font-weight="400" letter-spacing="0" font-family="Arial,Helvetica,sans-serif" fill="#cedbfd">2026-12-15</text>
+<text x="32" y="446" font-size="27" font-weight="700" letter-spacing="0" font-family="Arial,Helvetica,sans-serif" fill="#b5cbff">36 rated contests</text>
+<text x="447" y="405" font-size="27" font-weight="400" letter-spacing="0" font-family="Arial,Helvetica,sans-serif" fill="#cedbfd">2026-12-15</text>
 <polyline points="32.0,541.0 48.3,520.6 64.6,509.6 80.9,504.1 97.1,495.7 113.4,490.1 129.7,488.4 146.0,488.6 162.3,491.4 178.6,487.9 194.9,484.3 211.1,485.9 227.4,480.9 243.7,479.3 260.0,477.4 276.3,480.7 292.6,480.9 308.9,476.4 325.1,471.2 341.4,469.9 357.7,470.6 374.0,468.2 390.3,465.5 406.6,462.5 422.9,464.9 439.1,464.6 455.4,465.8 471.7,464.1 488.0,462.1 504.3,461.0 520.6,463.4 536.9,467.3 553.1,466.2 569.4,466.2 585.7,459.0 602.0,459.4" pathLength="1" stroke-dasharray="1 1" stroke="#87ccff" stroke-width="4" fill="none" stroke-linejoin="round"/>
 <circle cx="585.7" cy="459.0" r="7" fill="#ff8578"/></svg>

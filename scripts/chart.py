@@ -39,8 +39,8 @@ def render(mobile):
     else:
         label(395, 305, "PEAK RATING", 23, ink, 3)
     label(x, bottom+52, f"{ratings[-1]} current", 33, "#ffffff")
-    label(x, bottom+94, f"{len(ratings)} rated contests", 24, "#b5cbff")
-    label(w-187, bottom+53 if mobile else h-29, data["date"], 24, "#cedbfd", 0, 400)
+    label(x, bottom+94, f"{len(ratings)} rated contests", 27, "#b5cbff")
+    label(w-193, bottom+53 if mobile else h-29, data["date"], 27, "#cedbfd", 0, 400)
     left, right = (x,w-38) if mobile else (332,w-232)
     floor, height = (h-33,82) if mobile else (h-26,85)
     low, high = min(ratings), max(ratings)
@@ -55,5 +55,3 @@ def render(mobile):
 
 for mobile, suffix in [(False, ""), (True, "-m")]:
     Path(f"art/cover{suffix}.svg").write_text(render(mobile), encoding="utf-8")
-
-
