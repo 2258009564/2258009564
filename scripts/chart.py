@@ -1,57 +1,40 @@
-"""Render self-contained GitHub covers. Run from the repository root."""
+"""Rebuild self-contained responsive covers from the verified rating history."""
 from base64 import b64encode
-from pathlib import Path
 import json
+from pathlib import Path
 
 data = json.loads(Path("data/rating.json").read_text())
 ratings = data["ratings"]
-avatar = b64encode(Path("data/avatar.png").read_bytes()).decode()
-ink, blue = "#162144", "#244ac9"
 
 
-def render(mobile):
-    w, h = (640, 574) if mobile else (1200, 492)
-    size = 363 if mobile else 530
-    x = 32 if mobile else 54
-    bottom = 352 if mobile else 354
+def render(mobile, suffix):
+    width, height = (600, 884) if mobile else (1000, 724)
+    base = b64encode(Path(f"data/base{suffix}.webp").read_bytes()).decode()
     parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
- viewBox="0 0 {w} {h}" font-family="Arial,Helvetica,sans-serif">
+ viewBox="0 0 {width} {height}" font-family="Arial,Helvetica,sans-serif" fill="white">
 <title>alisa22580 · Codeforces peak {max(ratings)}, current {ratings[-1]}</title>
-<defs>
- <linearGradient id="fade"><stop stop-color="#e9e9f3"/><stop offset="1" stop-color="#e9e9f3" stop-opacity="0"/></linearGradient>
- <style>@media (prefers-reduced-motion:no-preference){{polyline{{animation:trace 1.25s ease-out}}@keyframes trace{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}}}</style>
-</defs>
-<rect width="100%" height="100%" fill="#e9e9f3"/>
-<image x="{w-size}" y="-4" width="{size}" height="{size}" xlink:href="data:image/png;base64,{avatar}"/>
-<rect x="{w-size-1}" width="{size*.23}" height="{size}" fill="url(#fade)"/>
-<rect y="{bottom}" width="{w}" height="{h-bottom}" fill="{ink}"/>"""]
+<style>@media (prefers-reduced-motion:no-preference){{polyline{{animation:trace 1.25s ease-out}}@keyframes trace{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}}}</style>
+<image width="{width}" height="{height}" xlink:href="data:image/webp;base64,{base}"/>"""]
 
-    def label(left, y, text, px, color=ink, spacing=0, weight=700, family="Arial,Helvetica,sans-serif"):
-        parts.append(f'<text x="{left}" y="{y}" font-size="{px}" font-weight="{weight}" '
-                     f'letter-spacing="{spacing}" font-family="{family}" fill="{color}">{text}</text>')
+    def label(x, y, value, size, spacing=0):
+        parts.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="700" '
+                     f'letter-spacing="{spacing}">{value}</text>')
 
-    label(x, 52 if mobile else 60, "ACMer", 28 if mobile else 30, blue, 1)
-    label(x-3, 122 if mobile else 164, "alisa22580", 52 if mobile else 115, ink, -3 if mobile else -6, 700, "Georgia,serif")
-    label(x-5, 246 if mobile else 310, str(max(ratings)), 108 if mobile else 145, blue, -5)
-    label(x if mobile else 393, 301 if mobile else 262, "Codeforces", 29 if mobile else 34)
-    if mobile:
-        label(x, 335, "PEAK RATING", 21, ink, 2)
-    else:
-        label(395, 305, "PEAK RATING", 23, ink, 3)
-    label(x, bottom+52, f"{ratings[-1]} current", 33, "#ffffff")
-    label(x, bottom+94, f"{len(ratings)} rated contests", 27, "#b5cbff")
-    label(w-193, bottom+53 if mobile else h-29, data["date"], 27, "#cedbfd", 0, 400)
-    left, right = (x,w-38) if mobile else (332,w-232)
-    floor, height = (h-33,82) if mobile else (h-26,85)
+    label(45 if mobile else 69, 535, max(ratings), 120 if mobile else 156, -8)
+    x = 335 if mobile else 490
+    label(x, 442 if mobile else 388, f"{ratings[-1]} current", 31 if mobile else 28)
+    label(x, 488 if mobile else 568, f"{len(ratings)} rated contests", 23 if mobile else 20)
+    label(x if mobile else 822, 535 if mobile else 568, data["date"], 22 if mobile else 20)
+    left, right, floor, span = (56, 562, 700, 100) if mobile else (490, 940, 522, 104)
     low, high = min(ratings), max(ratings)
     points = [(left+i*(right-left)/max(1,len(ratings)-1),
-               floor-height*(v-low)/max(1,high-low)) for i,v in enumerate(ratings)]
+               floor-span*(v-low)/max(1,high-low)) for i,v in enumerate(ratings)]
     coords = " ".join(f"{a:.1f},{b:.1f}" for a,b in points)
     a,b = points[ratings.index(high)]
-    parts.append(f'<polyline points="{coords}" pathLength="1" stroke-dasharray="1 1" stroke="#87ccff" stroke-width="4" fill="none" stroke-linejoin="round"/>')
-    parts.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="7" fill="#ff8578"/></svg>')
+    parts.append(f'<polyline points="{coords}" pathLength="1" stroke-dasharray="1 1" stroke="#ffffff" stroke-width="4" fill="none" stroke-linejoin="round"/>')
+    parts.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="8" fill="#ff7351"/></svg>')
     return "\n".join(parts)
 
 
 for mobile, suffix in [(False, ""), (True, "-m")]:
-    Path(f"art/cover{suffix}.svg").write_text(render(mobile), encoding="utf-8")
+    Path(f"art/cover{suffix}.svg").write_text(render(mobile, suffix), encoding="utf-8")
