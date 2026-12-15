@@ -1,143 +1,88 @@
-<picture><source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg" /><img src="./assets/banner.svg" width="100%" alt="alisa22580 · Competitive Programming / Systems / Tools · 从算法出发，向系统深处。" /></picture>
-
-<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/status-mobile.svg" /><img src="./assets/status.svg" width="100%" alt="Competitive programmer · Exploring storage and distributed systems · Building tools" /></picture></p>
-
-<p align="center">
-  <a href="https://alisa22580.com/"><b>数字花园</b></a> &nbsp; · &nbsp;
-  <a href="https://codeforces.com/profile/alisa22580"><b>Codeforces</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/2258009564?tab=repositories"><b>项目仓库</b></a>
-</p>
-
-### 👋 About
-
-我是 **alisa22580**，软件工程学生、ACMer。以 C++ 和算法竞赛为起点，向存储与分布式基础设施深入；也用 Go、JavaScript 和 Lua 做学习实验、浏览器工具与编辑器插件。
-
-```yaml
-base:  C++ / ACM
-focus: Systems & Infra
-build: Notes & tools
-```
-
-### 🏆 ICPC / CCPC
-
-| 年份 | 赛事 | 成绩 |
-| :---: | --- | --- |
-| 2026 | CCPC 区域赛 · 长春站 | 🥉 铜牌 |
-| 2026 | ICPC 重庆省赛 | 🥇 **金牌 · Rank 12** |
-| 2026 | ICPC 广西邀请赛 | 🥈 **银牌** |
-| 2026 | ICPC 沈阳邀请赛 | 🥈 **银牌** |
-| 2025 | CCPC 黑龙江省赛 | 🥈 **银牌** |
-| 2025 | CCPC 东北赛 | 🥉 铜牌 |
-
-#### 蓝桥杯
-
-| 年份 | 赛事 | 成绩 |
-| :---: | --- | --- |
-| 2026 | 第十七届蓝桥杯全国总决赛 | **一等奖** |
-| 2026 | 第十七届蓝桥杯黑龙江省赛 · C++ B 组 | **一等奖 · 黑龙江省第 2** |
-
-### 🚀 Selected projects
-
-<a href="https://github.com/2258009564/raft-study"><picture><source media="(max-width: 600px)" srcset="./assets/raft-mobile.svg" /><img src="./assets/raft.svg" width="100%" alt="Raft Study · Go / MIT 6.5840" /></picture></a>
-
-Raft 的中文架构笔记与阶段验收记录；公开仓库为学习文档。
-
-<a href="https://github.com/2258009564/SelectEcho"><picture><source media="(max-width: 600px)" srcset="./assets/selectecho-mobile.svg" /><img src="./assets/selectecho.svg" width="100%" alt="SelectEcho · JavaScript / Browser Extension" /></picture></a>
-
-面向 Chrome / Edge 的划词翻译扩展，关注引擎策略与结构保真展示。
-
-<a href="https://github.com/2258009564/cph_for_nvim"><picture><source media="(max-width: 600px)" srcset="./assets/neovim-mobile.svg" /><img src="./assets/neovim.svg" width="100%" alt="CPH for Neovim · Lua / Competitive Programming" /></picture></a>
-
-接收 Competitive Companion 题目，在 Neovim 内管理用例、运行程序与比较输出。
-
-<a href="https://github.com/2258009564/MYWORK"><picture><source media="(max-width: 600px)" srcset="./assets/algorithms-mobile.svg" /><img src="./assets/algorithms.svg" width="100%" alt="MYWORK · C++ / Algorithms" /></picture></a>
-
-算法竞赛练习、C++ 模板与编辑器配置的积累。
-
-### 🛠 Tech stack
-
-**Languages**<br />
-<img src="./assets/stack-cpp.svg" alt="cpp" height="32" /> <img src="./assets/stack-go.svg" alt="go" height="32" /> <img src="./assets/stack-python.svg" alt="python" height="32" /> <img src="./assets/stack-javascript.svg" alt="javascript" height="32" /> <img src="./assets/stack-lua.svg" alt="lua" height="32" />
-
-**Workspace**<br />
-<img src="./assets/stack-git.svg" alt="git" height="32" /> <img src="./assets/stack-neovim.svg" alt="neovim" height="32" /> <img src="./assets/stack-vscode.svg" alt="vscode" height="32" />
-
-Windows / WSL · 算法练习 · 系统学习 · 工具开发
-
-### 📊 Coding activity
+<p><a href="https://codeforces.com/profile/alisa22580"><picture><source media="(max-width: 600px)" srcset="./art/cover-m.svg"><img align="top" width="100%" src="./art/cover.svg" alt="alisa22580 · ACMer · Codeforces 当前分、峰值与逐场走势。2026 ICPC Asia Shanghai Regional — Bronze，CCPC 长春铜牌，ICPC 重庆金牌第 12 名"></picture></a><a href="https://github.com/Glassous/BetterHRBUST"><picture><source media="(max-width: 600px)" srcset="./art/product-m.webp"><img align="top" width="100%" src="./art/product.webp" alt="BetterHRBUST · 哈尔滨理工大学开源教务客户端，支持离线课表、考试日程与成绩分析。Android、Web、Desktop、TUI、Userscript"></picture></a><picture><source media="(max-width: 600px)" srcset="./art/heroines-m.webp"><img align="top" width="100%" src="./art/heroines.webp" alt="Favorite Heroines · 新海天（9-nine-）、和泉妃爱（ハミダシクリエイティブ）、在原七海（RIDDLE JOKER）、春日野穹（ヨスガノソラ）"></picture><picture><source media="(max-width: 600px)" srcset="./art/log-m.svg"><img align="top" width="100%" src="./art/log.svg" alt="WakaTime 编码总时长、AI 编码时长、每周编辑器使用分布与 GitHub 逐日贡献日历"></picture></p>
 
 <details>
-<summary><b>展开 WakaTime 编码统计</b></summary>
+<summary>竞赛记录与奖项</summary>
+
+- **区域赛**　2026 ICPC Asia Shanghai Regional — Bronze。2026 CCPC 长春站铜牌。
+- **省赛**　2026 ICPC 重庆金牌（第 12 名），2025 CCPC 黑龙江银牌。
+- **邀请赛**　2026 ICPC 广西、沈阳两站银牌。
+- **东北赛**　2025 CCPC 铜牌。
+- **第十七届蓝桥杯**　全国总决赛一等奖，黑龙江省赛 C++ B 组一等奖（全省第 2 名）。
+
+</details>
+
+<details>
+<summary>WakaTime 每日编码明细</summary>
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C137%20hrs%2023%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-384%20hrs%2031%20mins-blue?style=flat)
 
-**🐱 My GitHub Data** 
+**🐱 My GitHub Data**
 
-> 📦 462.9 kB Used in GitHub's Storage 
- > 
+> 📦 462.9 kB Used in GitHub's Storage
+ >
 > 🏆 263 Contributions in the Year 2026
- > 
+ >
 > 💼 Opted to Hire
- > 
-> 📜 20 Public Repositories 
- > 
-> 🔑 4 Private Repositories 
- > 
-**I'm a Night 🦉** 
+ >
+> 📜 20 Public Repositories
+ >
+> 🔑 4 Private Repositories
+ >
+**I'm a Night 🦉**
 
 ```text
-🌞 Morning                47 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-🌆 Daytime                228 commits         ██████░░░░░░░░░░░░░░░░░░░   24.81 % 
-🌃 Evening                536 commits         ███████████████░░░░░░░░░░   58.32 % 
-🌙 Night                  108 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+🌞 Morning                47 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 %
+🌆 Daytime                228 commits         ██████░░░░░░░░░░░░░░░░░░░   24.81 %
+🌃 Evening                536 commits         ███████████████░░░░░░░░░░   58.32 %
+🌙 Night                  108 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.75 %
 ```
-📅 **I'm Most Productive on Friday** 
+📅 **I'm Most Productive on Friday**
 
 ```text
-Monday                   245 commits         ███████░░░░░░░░░░░░░░░░░░   26.66 % 
-Tuesday                  81 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-Wednesday                95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
-Thursday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-Friday                   264 commits         ███████░░░░░░░░░░░░░░░░░░   28.73 % 
-Saturday                 105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
-Sunday                   89 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+Monday                   245 commits         ███████░░░░░░░░░░░░░░░░░░   26.66 %
+Tuesday                  81 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 %
+Wednesday                95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.34 %
+Thursday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 %
+Friday                   264 commits         ███████░░░░░░░░░░░░░░░░░░   28.73 %
+Saturday                 105 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.43 %
+Sunday                   89 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 %
 ```
 
 
-📊 **This Week I Spent My Time On** 
+📊 **This Week I Spent My Time On**
 
 ```text
 🕑︎ Time Zone: Asia/Shanghai
 
-💬 Programming Languages: 
-Other                    10 hrs 37 mins      ████████████████████░░░░░   80.27 % 
-Python                   1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
-JavaScript               55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
-C++                      29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
-PowerShell               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+💬 Programming Languages:
+Other                    10 hrs 37 mins      ████████████████████░░░░░   80.27 %
+Python                   1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 %
+JavaScript               55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 %
+C++                      29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 %
+PowerShell               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 %
 
-🔥 Editors: 
-Codex Vscode             11 hrs 22 mins      █████████████████████░░░░   85.96 % 
-VS Code                  1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-Codex CLI                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
-Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+🔥 Editors:
+Codex Vscode             11 hrs 22 mins      █████████████████████░░░░   85.96 %
+VS Code                  1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 %
+Codex CLI                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 %
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 %
+Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 %
 
-🐱‍💻 Projects: 
-betterhrbust-android-app-6 hrs 26 mins       ████████████░░░░░░░░░░░░░   48.75 % 
-new-chat                 2 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
-MYWORK                   1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-https-github-com-fanzy27-44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-https-www-bilibili-com-vi34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+🐱‍💻 Projects:
+betterhrbust-android-app-6 hrs 26 mins       ████████████░░░░░░░░░░░░░   48.75 %
+new-chat                 2 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.78 %
+MYWORK                   1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 %
+https-github-com-fanzy27-44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 %
+https-www-bilibili-com-vi34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 %
 
-💻 Operating System: 
-Windows                  13 hrs 13 mins      █████████████████████████   100.00 % 
+💻 Operating System:
+Windows                  13 hrs 13 mins      █████████████████████████   100.00 %
 ```
 
-🤖 **AI Coding This Week** 
+🤖 **AI Coding This Week**
 
 ```text
 ⏱ AI Coding Time: 11 hrs 41 mins (88.38%)
@@ -150,9 +95,9 @@ Windows                  13 hrs 13 mins      ███████████�
 
 🧠 48 AI Sessions, 136 AI Prompts
 
-GPT                      630 lines           █████████████████████████   100.00 % 
-GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      630 lines           █████████████████████████   100.00 %
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 68.48% of written lines came from AI
@@ -161,14 +106,14 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 🚀 High AI Trust — 49.56% of changed lines were hand-edited
 ```
 
-**I Mostly Code in JavaScript** 
+**I Mostly Code in JavaScript**
 
 ```text
-JavaScript               4 repos             █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-Kotlin                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-C#                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
-PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+JavaScript               4 repos             █████░░░░░░░░░░░░░░░░░░░░   19.05 %
+Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 %
+Kotlin                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 %
+C#                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 %
+PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 %
 ```
 
 
@@ -183,9 +128,14 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 </details>
 
----
+<details>
+<summary>其他项目与开发环境</summary>
 
-<p align="center">
-  <b>把问题想清楚，把系统做扎实。</b><br />
-  <sub>Algorithms sharpen the mind. Systems deepen the craft.</sub>
-</p>
+- Raft Study · 分布式系统学习笔记
+- SelectEcho · 浏览器划词翻译扩展
+- cph_for_nvim · 从 Competitive Companion 接收样例并在 Neovim 中运行
+- MYWORK · 算法练习、模板与竞赛配置
+
+C++ · Go · Python · JavaScript · Lua · Git · Neovim · VS Code · Windows / WSL
+
+</details>
