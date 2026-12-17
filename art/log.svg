@@ -7,46 +7,46 @@
 <text x="75" y="112" font-size="71" letter-spacing="-4">Coding log</text>
 <path transform="translate(437 76)" fill="#ff6249" d="M0 -23 L5 -6 22 -15 10 0 23 7 6 6 4 23 -3 9 -20 20 -9 3 -23 -4 -6 -5Z"/>
 <text x="78" y="161" font-size="23" fill="#2548df">Code time</text>
-<text x="78" y="211" font-size="45" >1,140h 9m</text>
+<text x="78" y="211" font-size="45" >1,141h 14m</text>
 <text x="510" y="161" font-size="23" fill="#2548df">AI code time</text>
-<text x="510" y="211" font-size="45" >390h 55m</text>
+<text x="510" y="211" font-size="45" >392h 59m</text>
 <text x="78" y="270" font-size="26" >Editors this week</text>
 <text x="78" y="318" font-size="22" >Codex Vscode</text>
 <rect x="328" y="305" width="531.00" height="10" fill="#d0d4e8"/>
-<rect x="328" y="305" width="466.01" height="10" fill="#2548df"/>
-<text x="965" y="318" font-size="21" text-anchor="end">87.76%</text>
-<text x="78" y="360" font-size="22" >Codex CLI</text>
+<rect x="328" y="305" width="429.31" height="10" fill="#2548df"/>
+<text x="965" y="318" font-size="21" text-anchor="end">80.85%</text>
+<text x="78" y="360" font-size="22" >VS Code</text>
 <rect x="328" y="347" width="531.00" height="10" fill="#d0d4e8"/>
-<rect x="328" y="347" width="30.85" height="10" fill="#2548df"/>
-<text x="965" y="360" font-size="21" text-anchor="end">5.81%</text>
-<text x="78" y="402" font-size="22" >VS Code</text>
+<rect x="328" y="347" width="66.22" height="10" fill="#2548df"/>
+<text x="965" y="360" font-size="21" text-anchor="end">12.47%</text>
+<text x="78" y="402" font-size="22" >Codex CLI</text>
 <rect x="328" y="389" width="531.00" height="10" fill="#d0d4e8"/>
-<rect x="328" y="389" width="30.85" height="10" fill="#2548df"/>
-<text x="965" y="402" font-size="21" text-anchor="end">5.81%</text>
-<text x="78" y="460" font-size="23" fill="#2548df">68 AI sessions  ·  324 prompts this week</text>
+<rect x="328" y="389" width="31.86" height="10" fill="#2548df"/>
+<text x="965" y="402" font-size="21" text-anchor="end">6.00%</text>
+<text x="78" y="460" font-size="23" fill="#2548df">64 AI sessions  ·  328 prompts this week</text>
 <text x="78" y="527" font-size="26" >Last 7 days</text>
-<text x="965" y="527" font-size="26" text-anchor="end" fill="#2548df">17h 36m</text>
-<text x="78.0" y="579.6978195044494" font-size="21" >2:50</text>
-<rect x="78.0" y="588.6978195044494" width="113.28571428571428" height="61.30218049555066" fill="#2548df"/>
-<text x="78.0" y="679" font-size="18" >12/10</text>
-<text x="206.28571428571428" y="561.0" font-size="21" >3:42</text>
-<rect x="206.28571428571428" y="570.0" width="113.28571428571428" height="80.0" fill="#2548df"/>
-<text x="206.28571428571428" y="679" font-size="18" >12/11</text>
-<text x="334.57142857142856" y="593.6833651055582" font-size="21" >2:11</text>
-<rect x="334.57142857142856" y="602.6833651055582" width="113.28571428571428" height="47.31663489444183" fill="#2548df"/>
-<text x="334.57142857142856" y="679" font-size="18" >12/12</text>
-<text x="462.85714285714283" y="607.0113479592117" font-size="21" >1:34</text>
-<rect x="462.85714285714283" y="616.0113479592117" width="113.28571428571428" height="33.9886520407883" fill="#2548df"/>
-<text x="462.85714285714283" y="679" font-size="18" >12/13</text>
-<text x="591.1428571428571" y="581.0605830772272" font-size="21" >2:46</text>
-<rect x="591.1428571428571" y="590.0605830772272" width="113.28571428571428" height="59.93941692277286" fill="#2548df"/>
-<text x="591.1428571428571" y="679" font-size="18" >12/14</text>
-<text x="719.4285714285713" y="596.7417585179852" font-size="21" >2:03</text>
-<rect x="719.4285714285713" y="605.7417585179852" width="113.28571428571428" height="44.25824148201484" fill="#2548df"/>
-<text x="719.4285714285713" y="679" font-size="18" >12/15</text>
-<text x="847.7142857142857" y="587.440249733739" font-size="21" >2:29</text>
-<rect x="847.7142857142857" y="596.440249733739" width="113.28571428571428" height="53.5597502662609" fill="#2548df"/>
-<text x="847.7142857142857" y="679" font-size="18" >12/16</text>
+<text x="965" y="527" font-size="26" text-anchor="end" fill="#2548df">17h 05m</text>
+<text x="78.0" y="561.0" font-size="21" >3:42</text>
+<rect x="78.0" y="570.0" width="113.28571428571428" height="80.0" fill="#2548df"/>
+<text x="78.0" y="679" font-size="18" >12/11</text>
+<text x="206.28571428571428" y="593.6833651055582" font-size="21" >2:11</text>
+<rect x="206.28571428571428" y="602.6833651055582" width="113.28571428571428" height="47.31663489444183" fill="#2548df"/>
+<text x="206.28571428571428" y="679" font-size="18" >12/12</text>
+<text x="334.57142857142856" y="607.0113479592117" font-size="21" >1:34</text>
+<rect x="334.57142857142856" y="616.0113479592117" width="113.28571428571428" height="33.9886520407883" fill="#2548df"/>
+<text x="334.57142857142856" y="679" font-size="18" >12/13</text>
+<text x="462.85714285714283" y="581.0605830772272" font-size="21" >2:46</text>
+<rect x="462.85714285714283" y="590.0605830772272" width="113.28571428571428" height="59.93941692277286" fill="#2548df"/>
+<text x="462.85714285714283" y="679" font-size="18" >12/14</text>
+<text x="591.1428571428571" y="596.7417585179852" font-size="21" >2:03</text>
+<rect x="591.1428571428571" y="605.7417585179852" width="113.28571428571428" height="44.25824148201484" fill="#2548df"/>
+<text x="591.1428571428571" y="679" font-size="18" >12/15</text>
+<text x="719.4285714285713" y="582.4746944471415" font-size="21" >2:42</text>
+<rect x="719.4285714285713" y="591.4746944471415" width="113.28571428571428" height="58.52530555285847" fill="#2548df"/>
+<text x="719.4285714285713" y="679" font-size="18" >12/16</text>
+<text x="847.7142857142857" y="595.7609099437134" font-size="21" >2:06</text>
+<rect x="847.7142857142857" y="604.7609099437134" width="113.28571428571428" height="45.23909005628659" fill="#2548df"/>
+<text x="847.7142857142857" y="679" font-size="18" >12/17</text>
 <text x="78" y="750" font-size="26" >283 GitHub contributions</text>
 <text x="690" y="750" font-size="21" >2025-12-14 — 2026-12-17</text>
 <rect x="78.0" y="776.0" width="14.7" height="14.7" fill="#d0d4e8"><title>2025-12-14 · 0</title></rect>
