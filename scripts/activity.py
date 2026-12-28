@@ -4,9 +4,12 @@ import json
 import os
 import re
 import subprocess
+import sys
+import time
 from html import escape
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from urllib.parse import unquote
 
@@ -23,13 +26,51 @@ def summaries(key):
                       headers={"Authorization": "Basic " + auth})
     with urlopen(request, timeout=25) as response:
         rows = json.load(response)["data"]
-    days = [(date.fromisoformat(row["range"]["date"]), row["grand_total"]["total_seconds"])
-            for row in rows]
+    days = sorted((date.fromisoformat(row["range"]["date"]), row["grand_total"]["total_seconds"])
+                  for row in rows)
     if [d for d, _ in days] != [start + timedelta(days=i) for i in range(7)]:
         raise ValueError("Incomplete week")
     if any(not 0 <= seconds <= 86400 for _, seconds in days):
         raise ValueError("Invalid duration")
     return days
+
+
+def retry(call, attempts=3):
+    for attempt in range(attempts):
+        try:
+            return call()
+        except Exception as error:
+            if (isinstance(error, HTTPError) and error.code == 401) or attempt == attempts - 1:
+                raise
+            time.sleep(5 * (attempt + 1))
+
+
+def safe_summaries(key):
+    """A flaky WakaTime week must not fail the whole log update."""
+    try:
+        return retry(lambda: summaries(key))
+    except Exception as error:
+        if isinstance(error, HTTPError) and error.code == 401:
+            raise
+        print(f"warning: skipping Last 7 days ({error})", file=sys.stderr)
+        return []
+
+
+def fetch_calendar():
+    def load():
+        payload = subprocess.check_output(["gh", "api", "graphql", "-f", "query=" + QUERY],
+                                          timeout=30)
+        return json.loads(payload)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    calendar = retry(load)
+    counts = [d for w in calendar["weeks"] for d in w["contributionDays"]]
+    total = sum(d["contributionCount"] for d in counts)
+    if total != calendar["totalContributions"]:
+        # Right after the README commit the calendar can lag its own total;
+        # publish the sum of the cells actually drawn, not a stale mismatch.
+        print(f"warning: calendar total {calendar['totalContributions']} != cell sum {total}",
+              file=sys.stderr)
+        calendar["totalContributions"] = total
+    return calendar
 
 
 def totals(readme):
@@ -53,8 +94,9 @@ def weekly(readme):
 def draw(calendar, times, days, mobile, stats=((), None)):
     weeks = calendar["weeks"]
     counts = [d for w in weeks for d in w["contributionDays"]]
-    if len(counts) < 365 or sum(d["contributionCount"] for d in counts) != calendar["totalContributions"]:
+    if len(counts) < 365:
         raise ValueError("Incomplete calendar")
+    total = sum(d["contributionCount"] for d in counts)
     width, x, rail = (600, 54, 25) if mobile else (1000, 78, 37)
     y = 246
     editors, usage = stats
@@ -106,7 +148,7 @@ def draw(calendar, times, days, mobile, stats=((), None)):
             parts.append(f'<rect x="{left}" y="{y+99-h}" width="{step-15}" height="{h}" fill="#2548df"/>')
             text(left, y+128, d.strftime("%m/%d"), 18)
         y += 175
-    text(x, y+24, f'{calendar["totalContributions"]} GitHub contributions', 26)
+    text(x, y+24, f'{total} GitHub contributions', 26)
     text(x if mobile else width-310, y+58 if mobile else y+24,
          counts[0]["date"]+" — "+counts[-1]["date"], 21)
     step = (width-x-35)/len(weeks)
@@ -122,13 +164,12 @@ def draw(calendar, times, days, mobile, stats=((), None)):
 
 
 if __name__ == "__main__":
-    payload = subprocess.check_output(["gh", "api", "graphql", "-f", "query="+QUERY])
-    calendar = json.loads(payload)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    key = (os.environ.get("WAKATIME_API_KEY") or "").strip()
+    if not key and os.environ.get("GITHUB_ACTIONS"):
+        raise ValueError("Missing WakaTime secret")
+    calendar = fetch_calendar()
     readme = Path("README.md").read_text(encoding="utf8")
     times = totals(readme)
-    key = os.environ.get("WAKATIME_API_KEY")
-    days = summaries(key) if key else []
-    if not days and os.environ.get("GITHUB_ACTIONS"):
-        raise ValueError("Missing WakaTime secret")
+    days = safe_summaries(key) if key else []
     for suffix in ["", "-m"]:
         Path(f"art/log{suffix}.svg").write_text(draw(calendar, times, days, bool(suffix), weekly(readme)), encoding="utf8")
