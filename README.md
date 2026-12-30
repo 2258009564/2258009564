@@ -23,7 +23,7 @@
 
 > 📦 489.9 kB Used in GitHub's Storage 
  > 
-> 🏆 373 Contributions in the Year 2026
+> 🏆 525 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -34,21 +34,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                113 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
-🌆 Daytime                493 commits         ███████░░░░░░░░░░░░░░░░░░   29.17 % 
-🌃 Evening                944 commits         ██████████████░░░░░░░░░░░   55.86 % 
-🌙 Night                  140 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
+🌞 Morning                123 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
+🌆 Daytime                812 commits         ██████████░░░░░░░░░░░░░░░   38.05 % 
+🌃 Evening                1001 commits        ████████████░░░░░░░░░░░░░   46.91 % 
+🌙 Night                  198 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   298 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
-Tuesday                  106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
-Wednesday                108 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
-Thursday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
-Friday                   721 commits         ███████████░░░░░░░░░░░░░░   42.66 % 
-Saturday                 267 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
-Sunday                   150 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+Monday                   300 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
+Tuesday                  108 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
+Wednesday                448 commits         █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
+Thursday                 40 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+Friday                   787 commits         █████████░░░░░░░░░░░░░░░░   36.88 % 
+Saturday                 293 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+Sunday                   158 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
 ```
 
 
@@ -58,51 +58,52 @@ Sunday                   150 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   41.45 % 
-Python                   3 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   33.18 % 
-Markdown                 45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.24 % 
-Kotlin                   44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
-C++                      29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+Other                    5 hrs 13 mins       ██████████░░░░░░░░░░░░░░░   41.66 % 
+Python                   4 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   35.08 % 
+Markdown                 1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+Kotlin                   44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+C++                      29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
 
 🔥 Editors: 
-Codex Vscode             6 hrs 38 mins       ████████████████░░░░░░░░░   63.91 % 
-VS Code                  3 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   35.99 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Codex Vscode             8 hrs 30 mins       █████████████████░░░░░░░░   67.95 % 
+VS Code                  3 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   29.58 % 
+Codex CLI                18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
 Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-MYWORK                   2 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   26.70 % 
-sd 二开                    1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-new-chat                 56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
-Unknown Project          51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
-d-linux                  51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+MYWORK                   2 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   22.18 % 
+new-chat-2               1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
+sd 二开                    1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+new-chat-3               1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+d-linux                  51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
 
 💻 Operating System: 
-Windows                  10 hrs 24 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 50 mins (65.75%)
+⏱ AI Coding Time: 9 hrs (71.87%)
 
-✍️ 1,997 lines written by AI, 702 lines written by hand (73.99% AI-written)
+✍️ 3,882 lines written by AI, 702 lines written by hand (84.69% AI-written)
 
-🔤 3,651,170 Input Tokens, 544,961 Output Tokens
+🔤 6,244,749 Input Tokens, 734,537 Output Tokens
 
-💵 $102.97 Estimated AI Cost This Week
+💵 $107.42 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 198 AI Prompts
+🧠 53 AI Sessions, 234 AI Prompts
 
-GPT                      1,999 lines         █████████████████████████   100.00 % 
+GPT                      3,242 lines         █████████████████████░░░░   83.47 % 
+Codex-Vscode             642 lines           ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 73.99% of written lines came from AI
-📚 Verbose Prompter — average 2,905 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 30.69% of changed lines were hand-edited
+🤖 AI-Driven — 84.69% of written lines came from AI
+📚 Verbose Prompter — average 3,837 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 18.54% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -122,7 +123,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/2258009564/2258009564/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 23:51:49 UTC
+ Last Updated on 30/12/2026 23:54:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
